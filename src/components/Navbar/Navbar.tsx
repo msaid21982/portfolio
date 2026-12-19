@@ -21,7 +21,7 @@ export function Navbar() {
     <header className="navbar">
       <div className="container navbar__inner">
         <Link to="/" className="navbar__brand" onClick={closeMenu}>
-          <span className="navbar__mark">S</span>
+          <span className="navbar__mark">{profile.shortName.charAt(0)}</span>
           <span className="navbar__name">{profile.shortName}</span>
         </Link>
 

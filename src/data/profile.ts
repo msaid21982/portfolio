@@ -57,7 +57,7 @@ export type Profile = {
 
 export const profile: Profile = {
   name: 'Saeed Muthanna Hatem Saeed',
-  shortName: 'Saeed Saeed',
+  shortName: 'Muthanna Saeed',
   nameLines: ['Saeed Muthanna', 'Hatem Saeed'],
   role: 'IT Innovations in Business',
   location: 'Diyala, Iraq',
