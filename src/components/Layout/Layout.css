@@ -1,0 +1,27 @@
+.layout {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.layout__main {
+  flex: 1;
+  padding-top: var(--header-height);
+}
+
+.skip-link {
+  position: absolute;
+  top: -100px;
+  left: var(--gutter);
+  z-index: 60;
+  padding: 0.6rem 1rem;
+  border-radius: 8px;
+  background: var(--color-accent);
+  color: var(--color-bg);
+  font-weight: 500;
+  transition: top var(--duration) var(--ease);
+}
+
+.skip-link:focus-visible {
+  top: 1rem;
+}
